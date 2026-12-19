@@ -8,8 +8,8 @@ export const VistaPrevia = () => (
     <div className="vp-barra" role="note">
       <strong>VISTA PREVIA</strong>
       <span>
-        Sitio no gubernamental y no oficial · No es del ISSSTE ni del Gobierno de
-        México · Datos ficticios
+        En evaluación · Sitio no oficial y no operado por el gobierno ·
+        Datos ficticios
       </span>
     </div>
   </>

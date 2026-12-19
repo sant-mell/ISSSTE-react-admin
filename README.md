@@ -1,7 +1,9 @@
 # Padrón Infantil: Crecimiento y Desarrollo Saludable
 
-> **Preview only. Not a government site.**
-> This is a university project built for the TC2007B course at Tec de Monterrey. It is **not** developed, endorsed, hosted or operated by the ISSSTE or the Government of Mexico. The ISSSTE and Gobierno de México names and logos appear only to mimic the look of the institutional interface for a course prototype. Every record in this repository is fictitious, and the running app shows a permanent "VISTA PREVIA" banner and watermark on every screen.
+> **Preview only. Not an official or government-operated site.**
+> Developed together with the ISSSTE and currently under evaluation for real implementation by the Mexican government. This public build is a non-official preview: it is not hosted or operated by the ISSSTE or the Government of Mexico, and it does not imply their endorsement. Their names and logos appear only to reproduce the institutional look of the interface. Every record in this repository is fictitious, and the running app shows a permanent "VISTA PREVIA" banner and watermark on every screen.
+>
+> Live preview: https://sant-mell.github.io/ISSSTE-react-admin/ (frontend only; the API and database are not hosted, so sign-in is not available there).
 
 A web platform for registering children enrolled in day-care centers (EBDIs) and tracking their growth against WHO and CDC reference curves. The sensitive part is the data: it holds children's identities and health measurements, so most of the design effort went into **protecting personal data and limiting who can see what**.
 
@@ -73,7 +75,7 @@ This section describes what the code does today. Each item points at the file th
 
 ## Threat model and known limitations
 
-This is a course prototype, and these gaps are stated openly:
+This is a pre-production prototype, and these gaps are stated openly:
 
 - **Not audited or penetration-tested.** There is no automated test suite yet.
 - **No audit log.** Access to child records is not written to an immutable trail, which a real deployment handling health data would need.
@@ -114,8 +116,8 @@ The demo staff and guardian logins are listed in the header comment of [`databas
 
 ## Team
 
-Santiago Aguilar, Fernanda Portela and Vladimir Reyes, Tec de Monterrey, course TC2007B.
+Santiago Aguilar, Fernanda Portela and Vladimir Reyes, Tec de Monterrey, in collaboration with the ISSSTE.
 
 ## License and use
 
-Educational project. Growth reference data comes from the WHO Child Growth Standards and the CDC growth charts. It is not a medical device and must not be used for clinical decisions.
+Growth reference data comes from the WHO Child Growth Standards and the CDC growth charts. It is not a medical device and must not be used for clinical decisions.
