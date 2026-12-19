@@ -14,7 +14,7 @@ export const PlantillaGob = ({ children, acciones }: Props) => (
         <div className="gob-contenedor">
           <a href="https://www.gob.mx" className="gob-marca">
             <img
-              src="/Logo_GobiernoMexico.png"
+              src={`${import.meta.env.BASE_URL}Logo_GobiernoMexico.png`}
               alt="Logo del Gobierno de México"
               className="gob-marca-img"
             />
@@ -26,7 +26,7 @@ export const PlantillaGob = ({ children, acciones }: Props) => (
       <div className="gob-encabezado">
         <div className="gob-contenedor">
           <img
-            src="/Logo_ISSSTE.svg"
+            src={`${import.meta.env.BASE_URL}Logo_ISSSTE.svg`}
             alt="Logo del ISSSTE"
             className="gob-logo-img"
           />

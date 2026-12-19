@@ -62,7 +62,7 @@ const i18nProvider = {
 // App
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       {/* Configuración de idioma y tema para Ant Design */}
       <ConfigProvider theme={tema} locale={esEs}>
         <AntdApp>
